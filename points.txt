@@ -1,0 +1,15 @@
+# WHAT IS A SERVER?
+
+A server is a specialized computer or software system that provides data, resources, or services to other computers, called clients, over a network.
+Definition and Purpose
+A server can be either a hardware device or a software program designed to manage, store, and process data, responding to requests from clients over a network.
+# WHAT IS A ROUTE IN FLASK?
+
+In Flask (a Python web framework), a route is a URL pattern that tells the application which function should handle a specific web request.
+
+When a client (like a browser) visits a URL, Flask matches it to a defined route and runs the associated view function to generate a response.
+
+How it works
+You define a route using the @app.route() decorator.
+The string inside @app.route() specifies the URL path.
+The function below it is executed when that URL is requested.
