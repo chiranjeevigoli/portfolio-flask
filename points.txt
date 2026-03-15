@@ -3,6 +3,11 @@
 A server is a specialized computer or software system that provides data, resources, or services to other computers, called clients, over a network.
 Definition and Purpose
 A server can be either a hardware device or a software program designed to manage, store, and process data, responding to requests from clients over a network.
+
+# WHAT IS A REQUIREMENTS.txt FILE?
+
+A requirements file in programming is a plain text file that lists all the external packages or libraries a project depends on, often with specific version numbers, so that anyone can recreate the same environment consistently. 
+In Python, this is commonly named requirements.txt and used with pip install -r requirements.txt to install dependencies.
 # WHAT IS A ROUTE IN FLASK?
 
 In Flask (a Python web framework), a route is a URL pattern that tells the application which function should handle a specific web request.
