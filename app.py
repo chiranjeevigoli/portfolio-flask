@@ -6,15 +6,15 @@ app = Flask(__name__)   # object creation of app and __name__ tells the location
 def home():
     return render_template("index.html")
 
-@app.route("/about")
+@app.route("/About")
 def about():
     return render_template("about.html")
 
-@app.route("/contact")
+@app.route("/Contact")
 def contact():
     return render_template("contact.html")
 
-@app.route("/projects")
+@app.route("/Projects")
 def projects():
     return render_template("projects.html")
 
