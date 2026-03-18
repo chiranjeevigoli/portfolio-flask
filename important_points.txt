@@ -10,4 +10,4 @@ Important Points regarding the Flask:
 8. you have to link the style.css in the respective html files and then you have to use this
 pattern {{url_for('static', filename='css/style.css'}}
 
----------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------
