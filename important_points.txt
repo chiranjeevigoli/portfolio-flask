@@ -1,0 +1,13 @@
+Important Points regarding the Flask:
+
+1. import flask from Flask
+2. app = Flask(__name__)
+3. templates folder for the html files
+4. static folder --> css folder --> style.css for the css styling
+5. static folder contains all the css, java script files and images if not provided flask doesn't know about styling
+6. @app.route("") under this you need to link function
+7. use return render_template("html file") used for routing particular html file
+8. you have to link the style.css in the respective html files and then you have to use this
+pattern {{url_for('static', filename='css/style.css'}}
+
+---------------------------------------------------------------------------------------------------
