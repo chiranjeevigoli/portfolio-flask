@@ -2,4 +2,11 @@
 {% block content %}
         <h1>Contact Page</h1>
         <p>You can contact me here.</p>
+        <form method="POST" action="/contact">
+                <input type="text" name="name" placeholder="Your name" required><br><br>
+                <input type="email" name="email" placeholder="Your email" required><br><br>
+                <input type="tel" name="mobilenumber" placeholder="Your mobile number"><br><br>
+                <textarea name="message" placeholder="Enter your message" required></textarea><br><br>
+                <button type="submit">Send Message</button>
+        </form>
    {% endblock %}
