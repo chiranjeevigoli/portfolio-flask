@@ -30,7 +30,7 @@ def contact():
         contact = request.form["mobilenumber"]
         message = request.form["message"]
         
-        sql = "INSERT INTO info(name, email, contact, message) VALUES (%s, %s, %d, %s)"
+        sql = "INSERT INTO info(user_name, email, contact_number, message) VALUES (%s, %s, %d, %s)" 
         values = (name, email, contact, message)
         cursor.execute(sql, values)
         db.commit()
