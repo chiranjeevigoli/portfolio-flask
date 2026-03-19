@@ -1,6 +1,18 @@
-from flask import Flask, render_template, request    # this will install the flask framework
+from flask import Flask, render_template, request    # this will install the flask framework, render_template function, request
+import mysql.connector
+
+
 
 app = Flask(__name__)   # object creation of app and __name__ tells the location of the app
+
+db = mysql.connector.connect(
+    host = "localhost",
+    user = "root",
+    password = "Root@1346",
+    database = "Portfolio"
+)
+
+cursor = db.cursor()
 
 @app.route("/")
 def home():
@@ -17,7 +29,12 @@ def contact():
         email = request.form["email"]
         contact = request.form["mobilenumber"]
         message = request.form["message"]
-        print(name,'\n', email,'\n', contact,'\n', message)
+        
+        sql = "INSERT INTO info(name, email, contact, message) VALUES (%s, %s, %d, %s)"
+        values = (name, email, contact, message)
+        cursor.execute(sql, values)
+        db.commit()
+        print("Data inserted successfully")
         
     return render_template("contact.html")
 
