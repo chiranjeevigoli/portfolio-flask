@@ -40,7 +40,9 @@ def contact():
 
 @app.route("/Projects")
 def projects():
-    return render_template("projects.html")
+    cursor.execute("SELECT * FROM projects")
+    all_projects = cursor.fetchall()  # fetches all rows from table projects
+    return render_template("projects.html", projects=all_projects)
 
 if __name__ == "__main__":        # Ensures that server runs only when the file runs
     app.run(debug=True)
