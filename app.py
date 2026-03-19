@@ -15,7 +15,7 @@ def contact():
     if request.method == "POST":
         name = request.form["name"]
         email = request.form["email"]
-        contact = request.form["contact"]
+        contact = request.form["mobilenumber"]
         message = request.form["message"]
         print(name,'\n', email,'\n', contact,'\n', message)
         
