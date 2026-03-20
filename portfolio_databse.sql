@@ -20,4 +20,6 @@ INSERT INTO projects(title, description, link) VALUES
 ('WebScraping COVID-19 details', 'Built using Python, requests, Beautifulsoup', '#'),
 ('BlindReader device', 'A RaspberryPi based text to speech assistive device built using Python, Google api, OCR', '#');
 
+select * from info;
+
 
