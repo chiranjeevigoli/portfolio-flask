@@ -12,7 +12,7 @@ function type(){
     currentText = text[index];
 
     if (!isDeleting){
-        typingElement.textContent = currentText.substring(0, charIndex++);
+        typingElement.textContent =currentText.substring(0, charIndex++);
     }
     else{
         typingElement.textContent = currentText.substring(0, charIndex--);
