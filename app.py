@@ -45,4 +45,5 @@ def projects():
     return render_template("projects.html", projects=all_projects)
 
 if __name__ == "__main__":        # Ensures that server runs only when the file runs
-    app.run(debug=True)
+    #app.run(debug=True)
+    app.run(host="0.0.0.0", port = 10000)
