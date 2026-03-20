@@ -87,3 +87,8 @@ main {
 .project-card a:hover {
     background-color: #007b80;
 }
+
+#typing{
+    color: #00adb5;
+    margin-top: 10px;
+}
